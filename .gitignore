@@ -1,0 +1,6 @@
+__pycache__/
+.pytest_cache/
+.venv/
+# Ignore personal recordings but keep the examples
+*.wav
+!examples/*.wav
